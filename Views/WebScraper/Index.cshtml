@@ -1,0 +1,31 @@
+﻿@model ScraperModel
+
+<form asp-action="StartScraping" method="post">
+    <div class="form-group" style="padding-bottom:20px">
+        <label class="control-label" style="padding-bottom:20px">Please enter DIN Number</label>
+        <input asp-for="DINNumber" class="form-control" placeholder="Please enter DIN"/>
+        <span asp-validation-for="DINNumber" class="text-danger"></span>
+    </div>
+    <div class="form-group" style="padding-bottom:20px">
+        <label class="control-label" style="padding-bottom:20px">Please enter Diamater</label>
+        <input asp-for="Diameter" class="form-control" placeholder="Please enter Diameter" />
+        <span asp-validation-for="Diameter" class="text-danger"></span>
+    </div>
+    <div class="form-group" style="padding-bottom:20px">
+        <label class="control-label" style="padding-bottom:20px">Please enter Length in mm</label>
+        <input asp-for="LengthMM" type="text" class="form-control" placeholder="Please enter Length in mm" />
+        <span asp-validation-for="LengthMM" class="text-danger"></span>
+    </div>
+    <div class="form-group" style="padding-bottom:20px">
+        <label class="control-label" style="padding-bottom:20px">Please enter Quality</label>
+        <input asp-for="Quality" class="form-control" placeholder="Please enter Quality" />
+        <span asp-validation-for="Quality" class="text-danger"></span>
+    </div>
+    <div class="form-group" style="padding-bottom:20px">
+        <label class="control-label" style="padding-bottom:20px">Please enter Surface</label>
+        <input asp-for="Surface" class="form-control" placeholder="Please enter Surface" />
+        <span asp-validation-for="Surface" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Start Scraping</button>
+</form>

@@ -1,0 +1,9 @@
+﻿@model IndustriSalgModel
+<form asp-action="IndustriSalg" method="post">
+    <div class="form-group" style="padding-bottom:20px">
+        <label class="control-label" style="padding-bottom:20px">Please enter Article Number</label>
+        <input asp-for="ArticleNumber" class="form-control" placeholder="Please enter Article Number" />
+        <span asp-validation-for="ArticleNumber" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Start Scraping</button>
+</form>

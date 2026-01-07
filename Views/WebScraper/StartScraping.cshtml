@@ -1,0 +1,166 @@
+﻿@model ScraperResults
+@{
+    ViewData["Title"] = "Scraping Results";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3 text-center">🔍 Scraping Results Summary</h2>
+
+    <!-- Timing Info -->
+    <div class="row mb-4 text-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-success">
+                <div class="card-body">
+                    <h5 class="card-title text-success">Kobout</h5>
+                    <p class="card-text">
+                        <strong>Time Taken:</strong> @Model.KoboutTimeTaken s<br />
+                        <strong>Results Count:</strong> @(Model.Kobout.Count > 0 ? Model.Kobout.Count-1:0)
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card shadow-sm border-primary">
+                <div class="card-body">
+                    <h5 class="card-title text-primary">Schaefer</h5>
+                    <p class="card-text">
+                        <strong>Time Taken:</strong> @Model.SchaeferTimeTaken s<br />
+                        <strong>Results Count:</strong> @Model.Schaefer.Count
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Comparison Table -->
+    <div class="card shadow-sm mb-5">
+        <div class="card-header bg-dark text-white">
+            <h5 class="mb-0">🧾 Comparison Table</h5>
+        </div>
+        <div class="card-body table-responsive">
+            @if (Model.Comparison?.Any() == true)
+            {
+                <table class="table table-bordered align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th style="width: 25%">Property</th>
+                            <th style="width: 35%">Kobout Value</th>
+                            <th style="width: 35%">Schaefer Value</th>
+                            <th style="width: 5%">Match</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.Comparison)
+                        {
+                            <tr class="@(item.Match ? "table-success" : "table-danger")">
+                                <td>@item.Property</td>
+                                <td>@item.KoboutValue</td>
+                                <td>@item.SchaeferValue</td>
+                                <td class="text-center">
+                                    @if (item.Match)
+                                    {
+                                        <span class="text-success fw-bold">✔</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-danger fw-bold">✖</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <p class="text-muted">No comparison data available.</p>
+            }
+        </div>
+    </div> 
+
+    <!-- Detailed Results (Accordion) -->
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Kobout Section -->
+            <div class="col-md-6">
+                <div class="accordion" id="koboutAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="koboutHeader">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#koboutCollapse">
+                                🧩 Kobout Raw Data
+                            </button>
+                        </h2>
+                        <div id="koboutCollapse" class="accordion-collapse collapse show">
+                            <div class="accordion-body">
+                                @if (Model.Kobout?.Any() == true)
+                                {
+                                    @foreach (var dict in Model.Kobout)
+                                    {
+                                        <div class="card mb-3 border-success shadow-sm">
+                                            <div class="card-body">
+                                                <ul class="list-group list-group-flush">
+                                                    @foreach (var kv in dict)
+                                                    {
+                                                        <li class="list-group-item d-flex justify-content-between">
+                                                            <strong>@kv.Key</strong>
+                                                            <span>@kv.Value</span>
+                                                        </li>
+                                                    }
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    }
+                                }
+                                else
+                                {
+                                    <p class="text-muted">No results found for Kobout.</p>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Schaefer Section -->
+            <div class="col-md-6">
+                <div class="accordion" id="schaeferAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="schaeferHeader">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#schaeferCollapse">
+                                🔩 Schaefer Raw Data
+                            </button>
+                        </h2>
+                        <div id="schaeferCollapse" class="accordion-collapse collapse show">
+                            <div class="accordion-body">
+                                @if (Model.Schaefer?.Any() == true)
+                                {
+                                    @foreach (var dict in Model.Schaefer)
+                                    {
+                                        <div class="card mb-3 border-primary shadow-sm">
+                                            <div class="card-body">
+                                                <ul class="list-group list-group-flush">
+                                                    @foreach (var kv in dict)
+                                                    {
+                                                        <li class="list-group-item d-flex justify-content-between">
+                                                            <strong>@kv.Key</strong>
+                                                            <span>@kv.Value</span>
+                                                        </li>
+                                                    }
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    }
+                                }
+                                else
+                                {
+                                    <p class="text-muted">No results found for Schaefer.</p>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

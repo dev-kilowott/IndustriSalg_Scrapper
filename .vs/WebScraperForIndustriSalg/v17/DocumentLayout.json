@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|c:\\users\\administrator\\downloads\\webscraperforindustrisalg (2)\\webscraperforindustrisalg\\controllers\\webscrapercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|solutionrelative:controllers\\webscrapercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|c:\\users\\administrator\\downloads\\webscraperforindustrisalg (2)\\webscraperforindustrisalg\\views\\webscraper\\startscraping.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|solutionrelative:views\\webscraper\\startscraping.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|c:\\users\\administrator\\downloads\\webscraperforindustrisalg (2)\\webscraperforindustrisalg\\models\\scraperresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|solutionrelative:models\\scraperresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|c:\\users\\administrator\\downloads\\webscraperforindustrisalg (2)\\webscraperforindustrisalg\\views\\webscraper\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|solutionrelative:views\\webscraper\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|c:\\users\\administrator\\downloads\\webscraperforindustrisalg (2)\\webscraperforindustrisalg\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|c:\\users\\administrator\\downloads\\webscraperforindustrisalg (2)\\webscraperforindustrisalg\\models\\scrapermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|solutionrelative:models\\scrapermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|c:\\users\\administrator\\downloads\\webscraperforindustrisalg (2)\\webscraperforindustrisalg\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA32FA0F-513B-4C39-BC2A-E86035DBF0C8}|WebScraperForIndustriSalg.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScraperResults.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Models\\ScraperResults.cs",
+              "RelativeDocumentMoniker": "Models\\ScraperResults.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Models\\ScraperResults.cs",
+              "RelativeToolTip": "Models\\ScraperResults.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:17:16.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T04:02:31.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Views\\WebScraper\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\WebScraper\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Views\\WebScraper\\Index.cshtml",
+              "RelativeToolTip": "Views\\WebScraper\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T03:58:31.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScraperModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Models\\ScraperModel.cs",
+              "RelativeDocumentMoniker": "Models\\ScraperModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Models\\ScraperModel.cs",
+              "RelativeToolTip": "Models\\ScraperModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:33:33.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebScraperController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Controllers\\WebScraperController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WebScraperController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Controllers\\WebScraperController.cs",
+              "RelativeToolTip": "Controllers\\WebScraperController.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAcwNAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:32:30.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StartScraping.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Views\\WebScraper\\StartScraping.cshtml",
+              "RelativeDocumentMoniker": "Views\\WebScraper\\StartScraping.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Views\\WebScraper\\StartScraping.cshtml",
+              "RelativeToolTip": "Views\\WebScraper\\StartScraping.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T05:21:25.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WebScraperForIndustriSalg (2)\\WebScraperForIndustriSalg\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:32:05.516Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
